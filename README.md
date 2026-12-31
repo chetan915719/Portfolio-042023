@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Where it runs
+
+This branch (`main`) holds the source. `npm run deploy` builds the site into `dist` and pushes it to the `gh-pages` branch, which GitHub Pages serves at https://chetantiwari.in.
+
+The site runs on its own, with no app manager. `appmanager.toml` lets Sanchalak, an app manager on another computer, watch it: whether it answers over HTTPS, the days left on its certificate and its last deploys. Nothing here starts, needs or reaches Sanchalak, and the file is not part of the published site.

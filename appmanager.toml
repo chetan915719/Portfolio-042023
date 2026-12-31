@@ -1,0 +1,15 @@
+# For Sanchalak, Chetan's app manager: it watches the published site from another computer.
+# The site needs none of this to build, deploy or run.
+
+[plugin]
+id = "portfolio"
+name = "Portfolio"
+kind = "app"
+contract = "2"
+
+[remote]
+host = "chetantiwari.in"
+health_url = "https://chetantiwari.in/"
+interval_seconds = 300
+logs = "deploys"                                 # the last deploys of GitHub Pages
+repository = "chetan915719/Portfolio-042023"
